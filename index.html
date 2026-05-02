@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Block Blast Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="start-screen" class="overlay">
+        <div class="overlay-content">
+            <h1 class="game-title">BLOCK BLAST</h1>
+            <button id="start-btn">PLAY</button>
+        </div>
+    </div>
+
+    <div class="game-container">
+        <header>
+            <div class="score-container">
+                <span class="score-label">SCORE</span>
+                <span id="score">0</span>
+            </div>
+            <div class="score-container" style="text-align: right; align-items: flex-end;">
+                <span class="score-label">BEST</span>
+                <span id="high-score">0</span>
+            </div>
+            <!-- The combo container will be positioned absolutely or relative to the header -->
+        </header>
+        <div class="combo-container" id="combo-container">
+            <span id="combo">Combo x1!</span>
+        </div>
+
+        <div id="board" class="board"></div>
+
+        <div id="pieces-tray" class="pieces-tray">
+            <!-- 3 pieces will be injected here -->
+        </div>
+
+        <div id="game-over" class="overlay hidden">
+            <div class="overlay-content">
+                <h2>Game Over!</h2>
+                <p>Final Score: <span id="final-score">0</span></p>
+                <button id="restart-btn">Try Again</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- For ghost preview and drag rendering -->
+    <div id="drag-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
